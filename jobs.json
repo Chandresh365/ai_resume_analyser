@@ -1,0 +1,5 @@
+{
+  "Web Developer": ["HTML", "CSS", "JavaScript", "React", "Node", "Bootstrap"],
+  "Data Analyst": ["Python", "SQL", "Excel", "Power BI", "Pandas"],
+  "AI Engineer": ["Python", "Machine Learning", "TensorFlow", "Deep Learning"]
+}
